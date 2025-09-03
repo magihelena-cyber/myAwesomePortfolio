@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: seashell;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    color: dimgray;
+    margin: 40px;
+}
+
+img {
+    display: block;
+    margin: 50px auto;
+    border-radius: 50%;
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+h3 {
+    font-family: 'Oswald', 'sans-serif';
+    text-align: center;
+    color: darkslategray;
+    font-size: 28px;
+}
+
+h2 {
+    font-family: 'Oswald', 'sans-serif';
+    text-align: center;
+    color: darkslategray;
+    font-size: 36px;
+} 
+
+
+
+table {
+    width: 50%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    border: 1px solid dimgray;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: lightgray;
+    color: darkslategray;
+    font-weight: bold;
+}
+td {
+    background-color: white;
+}
+
+tr:nth-child(even) td {
+    background-color: #f9f9f9;
+}
+tr:hover td {
+    background-color: #f1f1f1;
+}
+p {
+    line-height: 1.6;
+    margin: 20px 0;
+    text-align: center;
+}
+
+a {
+    color: teal;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 22px;
+    display: block;
+    text-align: center;
+    margin: 20px 0;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: dimgray;
+    margin: 40px 0;
+}
+table {
+    border: 2px solid dimgray;
+}
+table {
+    border: 2px solid dimgray;
+}
+
+ul {
+    list-style-type: none;
+    text-align: center;
+    margin: 20px auto;
+    width: 90px;
+    padding: 0;
+    color: teal;
+}
+
+ul li:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+hr {
+    width: 450px;
+    margin: 40px auto;
+}
